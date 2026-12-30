@@ -335,8 +335,8 @@ Contiene un UNICO bloque script type="application/ld+json" con @graph:
 |-------|-------|
 | Nombre | Plomero Culiacan Pro |
 | Dominio | plomeroculiacanpro.mx |
-| Telefono | +52 667 392 2273 |
-| WhatsApp | 526673922273 |
+| Telefono | +52 667 478 7021 |
+| WhatsApp | 526674787021 |
 | Email | contacto@plomeroculiacanpro.mx |
 | Ciudad | Culiacan |
 | Estado | Sinaloa |

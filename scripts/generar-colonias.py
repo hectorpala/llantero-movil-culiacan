@@ -15,8 +15,8 @@ BLOQUE_SIZE = 15
 
 DOMAIN = "https://llanteramovilculiacanpro.mx"
 BUSINESS_NAME = "Llantero Movil Culiacan Pro"
-WHATSAPP = "526673922273"
-PHONE = "667-392-2273"
+WHATSAPP = "526674787021"
+PHONE = "667-478-7021"
 THEME_COLOR = "#E36414"
 
 

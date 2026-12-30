@@ -172,7 +172,7 @@
                                       'Telefono: ' + telefono + '\n' +
                                       'Email: ' + email + '\n' +
                                       'Mensaje: ' + mensaje;
-                const whatsappURL = 'https://wa.me/526673922273?text=' + encodeURIComponent(whatsappMessage);
+                const whatsappURL = 'https://wa.me/526674787021?text=' + encodeURIComponent(whatsappMessage);
 
                 window.open(whatsappURL, '_blank');
                 window.location.href = '/gracias';
@@ -186,7 +186,7 @@
                                   'Telefono: ' + telefono + '\n' +
                                   'Email: ' + email + '\n' +
                                   'Mensaje: ' + mensaje;
-            const whatsappURL = 'https://wa.me/526673922273?text=' + encodeURIComponent(whatsappMessage);
+            const whatsappURL = 'https://wa.me/526674787021?text=' + encodeURIComponent(whatsappMessage);
             window.location.href = whatsappURL;
         }
     });

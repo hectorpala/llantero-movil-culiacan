@@ -60,8 +60,8 @@
 ## Datos del Negocio
 
 - **Dominio:** llanteramovilculiacanpro.mx
-- **WhatsApp:** 526673922273
-- **Telefono:** 667-392-2273
+- **WhatsApp:** 526674787021
+- **Telefono:** 667-478-7021
 - **Ciudad:** Culiacan, Sinaloa, MX
 - **Horario:** 24/7
 - **Colonias:** 644 landing pages
